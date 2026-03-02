@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Flairgrance | Luxury Perfumery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div class="sidebar" id="sidebar">
+        <div class="close-btn" onclick="toggleMenu()"><i class='bx bx-x'></i></div>
+        <ul class="side-links">
+            <li><a href="#" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#" onclick="toggleMenu()">Collections</a></li>
+            <li><a href="#" onclick="toggleMenu()">The Founder</a></li>
+            <li><a href="#" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="bg-video">
+                <source src="hero.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+        </div>
+
+        <nav class="navbar">
+            <div class="logo">FLAIRGRANCE</div>
+            
+            <ul class="nav-links">
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">The Founder</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span>MENU</span>
+                <i class='bx bx-menu-alt-right'></i>
+            </div>
+        </nav>
+
+        <div class="content">
+            <div class="text-wrapper">
+                <span class="eyebrow">Curated by Miwa Olorunfemi</span>
+                <h1 class="headline">Elegance is <br> <i>Invisible.</i></h1>
+                <p class="description">
+                    Professional-grade fragrances for the modern soul. Experience a digital flagship designed for Nigeria's premier scent boutique.
+                </p>
+                <div class="cta-wrapper">
+                    <a href="#" class="btn-light">Explore Catalog</a>
+                    <a href="#" class="btn-outline">The Experience</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-footer">
+            <div class="detail">EST. 2026</div>
+            <div class="detail">ABUJA • NIGERIA</div>
+        </div>
+    </section>
+
+<div class="modal-overlay" id="productModal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <div class="modal-body">
+            <div class="modal-img">
+                <img id="modalImg" src="" alt="">
+            </div>
+            <div class="modal-text">
+                <h2 id="modalTitle">Product Name</h2>
+                <p class="modal-price" id="modalPrice">₦0</p>
+                <div class="scent-notes">
+                    <h4>Scent Profile</h4>
+                    <p id="modalNotes">Loading notes...</p>
+                </div>
+                <button class="btn-light" onclick="addToCartFromModal()">Add to Vanity</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <section class="featured-products">
+    <div class="container">
+        <div class="section-header">
+            <span class="eyebrow">The Curated Edit</span>
+            <h2 class="section-title">Signature <i>Scents</i></h2>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&q=80&w=600" alt="Midnight Oud">
+                    <div class="card-overlay">
+                        <button class="add-to-vanity">Add to Vanity</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="category">Intense • Woody</span>
+                    <h3 class="product-name">Midnight Oud</h3>
+                    <p class="price">₦85,000</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&q=80&w=600" alt="Silk Petals">
+                    <div class="card-overlay">
+                        <button class="add-to-vanity">Add to Vanity</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="category">Light • Floral</span>
+                    <h3 class="product-name">Silk Petals</h3>
+                    <p class="price">₦62,000</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&q=80&w=600" alt="Ambra Noir">
+                    <div class="card-overlay">
+                        <button class="add-to-vanity">Add to Vanity</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="category">Warm • Amber</span>
+                    <h3 class="product-name">Ambra Noir</h3>
+                    <p class="price">₦94,500</p>
+                </div>
+            </div>
+        </div>
+</section>
+
+<div class="cart-icon" onclick="toggleCart()">
+    <i class='bx bx-shopping-bag'></i>
+    <span id="cart-count">0</span>
+</div>
+
+<div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+        <h3>Your Vanity</h3>
+        <i class='bx bx-x close-cart' onclick="toggleCart()"></i>
+    </div>
+    <div class="cart-items" id="cart-items">
+        </div>
+    <div class="cart-footer">
+        <div class="total-price">Total: ₦<span id="cart-total">0</span></div>
+        <button class="checkout-btn" onclick="checkoutToWhatsApp()">Order via WhatsApp</button>
+    </div>
+</div>
+ 
+<section class="trust-bar">
+    <div class="trust-item">
+        <i class='bx bx-Check-shield'></i>
+        <div>
+            <h4>100% Authentic</h4>
+            <p>Only original designer & niche blends.</p>
+        </div>
+    </div>
+    <div class="trust-item">
+        <i class='bx bx-Map'></i>
+        <div>
+            <h4>Nationwide Delivery</h4>
+            <p>From our Abuja hub to your doorstep.</p>
+        </div>
+    </div>
+    <div class="trust-item">
+        <i class='bx bx-Support'></i>
+        <div>
+            <h4>Scent Consultation</h4>
+            <p>Personalized help via WhatsApp.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="founder-section">
+    <div class="founder-content">
+        <div class="founder-image">
+            <img src="miwa.jpg" alt="Miwa Olorunfemi">
+            <div class="image-accent"></div>
+        </div>
+        <div class="founder-text">
+            <span class="eyebrow">The Visionary</span>
+            <h2>Curated by <i>Miwa Olorunfemi</i></h2>
+            <p>
+                "Fragrance is the most intense form of memory. I created Flairgrance to bring the world's most evocative scents to your vanity. Every bottle in this collection is a piece of art I've personally selected for the modern individual."
+            </p>
+            <a href="https://youtube.com/@Miwaolorunfemii" target="_blank" class="btn-outline">Watch on YouTube</a>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <span class="eyebrow">The Experience</span>
+            <h2 class="title">What They <i>Sensed</i></h2>
+        </div>
+
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                <p class="quote">"I’ve tried ouds from across the globe, but the Signature Blend from Flairgrance is on another level. I get compliments every single time I walk into a room."</p>
+                <div class="customer-info">
+                    <img src="https://i.pravatar.cc/150?u=1" alt="Customer">
+                    <div>
+                        <h5>Amina J.</h5>
+                        <span>Verified Collector</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card highlight">
+                <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                <p class="quote">"Miwa really has an eye—and a nose—for quality. The longevity of these perfumes is insane. 12 hours later and it’s still there. Truly 10/10."</p>
+                <div class="customer-info">
+                    <img src="https://i.pravatar.cc/150?u=2" alt="Customer">
+                    <div>
+                        <h5>David O.</h5>
+                        <span>Repeat Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                <p class="quote">"The delivery was swift, and the packaging felt like unboxing a piece of jewelry. Flairgrance is officially my new signature stop."</p>
+                <div class="customer-info">
+                    <img src="https://i.pravatar.cc/150?u=3" alt="Customer">
+                    <div>
+                        <h5>Sarah T.</h5>
+                        <span>Lifestyle Creator</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact-location" id="visit">
+    <div class="container">
+        <div class="contact-grid">
+            
+            <div class="contact-info">
+                <span class="eyebrow">Visit the Studio</span>
+                <h2 class="title">Experience the <i>Aroma</i></h2>
+                <p class="contact-desc">Step into our physical boutique in the heart of Abuja for a personalized scent consultation.</p>
+                
+                <div class="info-blocks">
+                    <div class="info-item">
+                        <i class='bx bx-map-pin'></i>
+                        <div>
+                            <h4>Our Address</h4>
+                            <p>Suite 17, Ridds Plaza, Wuye, Abuja 900108</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class='bx bx-time-five'></i>
+                        <div>
+                            <h4>Hours of Elegance</h4>
+                            <p>Mon — Sat: 9:00 AM – 9:00 PM</p>
+                            <p>Sunday: By Appointment</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class='bx bxl-whatsapp'></i>
+                        <div>
+                            <h4>Direct Line</h4>
+                            <p>+234 XXX XXX XXXX</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="sendEnquiry(event)">
+                    <input type="text" placeholder="Your Name" id="name" required>
+                    <textarea placeholder="How can we help you?" id="message" required></textarea>
+                    <button type="submit" class="btn-light">Send Message</button>
+                </form>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.1123456789!2d7.445!3d9.045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0b0000000000%3A0x0000000000000000!2sWuye%2C%20Abuja!5e0!3m2!1sen!2sng!4v1700000000000" 
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+                <div class="map-overlay"></div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h3 class="logo">FLAIRGRANCE</h3>
+            <p>Defining the art of scent in Nigeria. Visit our flagship store in Abuja.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+                <li><a href="#">Best Sellers</a></li>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Scent Quiz</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Suite 17, Ridds Plaza, Wuye, Abuja</p>
+            <p>orders@flairgrance.com</p>
+        </div>
+        <div class="footer-col">
+            <h4>Follow</h4>
+            <div class="social-links">
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-tiktok'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Flairgrance Ltd. Desinged by Temmie The Developer</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+    <script>
+        function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

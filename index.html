@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
@@ -46,16 +47,20 @@
 
         <div class="content">
             <div class="text-wrapper">
-                <span class="eyebrow">Curated by Miwa Olorunfemi</span>
-                <h1 class="headline">Elegance is <br> <i>Invisible.</i></h1>
-                <p class="description">
-                    Professional-grade fragrances for the modern soul. Experience a digital flagship designed for Nigeria's premier scent boutique.
-                </p>
-                <div class="cta-wrapper">
-                    <a href="#" class="btn-light">Explore Catalog</a>
-                    <a href="#" class="btn-outline">The Experience</a>
-                </div>
-            </div>
+    <span class="eyebrow" data-aos="fade-down" data-aos-delay="200">
+        Curated by Miwa Olorunfemi
+    </span>
+    <h1 class="headline" data-aos="fade-up" data-aos-delay="400">
+        Elegance is <br> <i>Invisible.</i>
+    </h1>
+    <p class="description" data-aos="fade-up" data-aos-delay="600">
+        Professional-grade fragrances for the modern soul...
+    </p>
+    <div class="cta-wrapper" data-aos="fade-up" data-aos-delay="800">
+        <a href="#" class="btn-light">Explore Catalog</a>
+        <a href="#" class="btn-outline">The Experience</a>
+    </div>
+</div>
         </div>
 
         <div class="hero-footer">
@@ -67,11 +72,11 @@
 <div class="modal-overlay" id="productModal">
     <div class="modal-content">
         <span class="close-modal" onclick="closeModal()">&times;</span>
-        <div class="modal-body">
+        <div class="modal-body" data-aos="fade-up" data-aos-delay="100">
             <div class="modal-img">
                 <img id="modalImg" src="" alt="">
             </div>
-            <div class="modal-text">
+            <div class="modal-text" data-aos="fade-up" data-aos-delay="100">
                 <h2 id="modalTitle">Product Name</h2>
                 <p class="modal-price" id="modalPrice">₦0</p>
                 <div class="scent-notes">
@@ -86,41 +91,43 @@
 
     <section class="featured-products">
     <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-aos="fade-up" data-aos-delay="100">
+            <div data-aos="fade-up" data-aos-delay="100">
             <span class="eyebrow">The Curated Edit</span>
             <h2 class="section-title">Signature <i>Scents</i></h2>
+            </div>
         </div>
 
-        <div class="product-grid">
-            <div class="product-card">
+        <div class="product-grid" data-aos="fade-up" data-aos-delay="100">
+            <div class="product-card" data-aos="fade-up" data-aos-delay="100">
                 <div class="product-image">
                     <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&q=80&w=600" alt="Midnight Oud">
                     <div class="card-overlay">
                         <button class="add-to-vanity">Add to Vanity</button>
                     </div>
                 </div>
-                <div class="product-info">
+                <div class="product-info" data-aos="fade-up" data-aos-delay="100">
                     <span class="category">Intense • Woody</span>
                     <h3 class="product-name">Midnight Oud</h3>
                     <p class="price">₦85,000</p>
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" data-aos="fade-up" data-aos-delay="100">
                 <div class="product-image">
                     <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&q=80&w=600" alt="Silk Petals">
                     <div class="card-overlay">
                         <button class="add-to-vanity">Add to Vanity</button>
                     </div>
                 </div>
-                <div class="product-info">
+                <div class="product-info" data-aos="fade-up" data-aos-delay="100">
                     <span class="category">Light • Floral</span>
                     <h3 class="product-name">Silk Petals</h3>
                     <p class="price">₦62,000</p>
                 </div>
             </div>
 
-            <div class="product-card">
+            <div class="product-card" data-aos="fade-up" data-aos-delay="100">
                 <div class="product-image">
                     <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&q=80&w=600" alt="Ambra Noir">
                     <div class="card-overlay">
@@ -155,21 +162,21 @@
 </div>
  
 <section class="trust-bar">
-    <div class="trust-item">
+    <div class="trust-item" data-aos="fade-up" data-aos-delay="100">
         <i class='bx bx-Check-shield'></i>
         <div>
             <h4>100% Authentic</h4>
             <p>Only original designer & niche blends.</p>
         </div>
     </div>
-    <div class="trust-item">
+    <div class="trust-item" data-aos="fade-up" data-aos-delay="100">
         <i class='bx bx-Map'></i>
         <div>
             <h4>Nationwide Delivery</h4>
             <p>From our Abuja hub to your doorstep.</p>
         </div>
     </div>
-    <div class="trust-item">
+    <div class="trust-item" data-aos="fade-up" data-aos-delay="100">
         <i class='bx bx-Support'></i>
         <div>
             <h4>Scent Consultation</h4>
@@ -180,12 +187,12 @@
 
 
 <section class="founder-section">
-    <div class="founder-content">
+    <div class="founder-content" data-aos="fade-up" data-aos-delay="100">
         <div class="founder-image">
             <img src="miwa.jpg" alt="Miwa Olorunfemi">
             <div class="image-accent"></div>
         </div>
-        <div class="founder-text">
+        <div class="founder-text" data-aos="fade-up" data-aos-delay="100">
             <span class="eyebrow">The Visionary</span>
             <h2>Curated by <i>Miwa Olorunfemi</i></h2>
             <p>
@@ -198,13 +205,13 @@
 
 <section class="testimonials">
     <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-aos="fade-up" data-aos-delay="100">
             <span class="eyebrow">The Experience</span>
             <h2 class="title">What They <i>Sensed</i></h2>
         </div>
 
         <div class="testimonial-grid">
-            <div class="testimonial-card">
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
                 <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
                 <p class="quote">"I’ve tried ouds from across the globe, but the Signature Blend from Flairgrance is on another level. I get compliments every single time I walk into a room."</p>
                 <div class="customer-info">
@@ -216,7 +223,7 @@
                 </div>
             </div>
 
-            <div class="testimonial-card highlight">
+            <div class="testimonial-card highlight" data-aos="fade-up" data-aos-delay="100">
                 <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
                 <p class="quote">"Miwa really has an eye—and a nose—for quality. The longevity of these perfumes is insane. 12 hours later and it’s still there. Truly 10/10."</p>
                 <div class="customer-info">
@@ -228,7 +235,7 @@
                 </div>
             </div>
 
-            <div class="testimonial-card">
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
                 <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
                 <p class="quote">"The delivery was swift, and the packaging felt like unboxing a piece of jewelry. Flairgrance is officially my new signature stop."</p>
                 <div class="customer-info">
@@ -247,7 +254,7 @@
     <div class="container">
         <div class="contact-grid">
             
-            <div class="contact-info">
+            <div class="contact-info" data-aos="fade-up" data-aos-delay="100">
                 <span class="eyebrow">Visit the Studio</span>
                 <h2 class="title">Experience the <i>Aroma</i></h2>
                 <p class="contact-desc">Step into our physical boutique in the heart of Abuja for a personalized scent consultation.</p>
@@ -261,7 +268,7 @@
                         </div>
                     </div>
 
-                    <div class="info-item">
+                    <div class="info-item" data-aos="fade-up" data-aos-delay="100">
                         <i class='bx bx-time-five'></i>
                         <div>
                             <h4>Hours of Elegance</h4>
@@ -337,5 +344,15 @@
             document.getElementById('sidebar').classList.toggle('active');
         }
     </script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200, // Slow and luxurious
+    once: true,     // Animation only happens once (stays professional)
+    offset: 100,    // Triggers when 100px of the element is visible
+    easing: 'ease-in-out-sine'
+  });
+</script>
 </body>
 </html>
